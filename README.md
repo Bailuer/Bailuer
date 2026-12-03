@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Yu Shuo
+# 👋 Hi, I'm Bailueryu
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2196F3&center=true&vCenter=true&width=540&lines=Robotics+%26+Mechatronics+student;AI+%2B+Robotics+builder;Industrial+automation+%26+Physical+AI;Exploring+Automated+Design+Intelligence" alt="Typing SVG" />
 
